@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSONSanity</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>JSONSanity</h1>
+        <p class="subtitle">Valid JSON is not always sane.</p>
+    </header>
+    
+    <main class="main-content">
+        <section class="input-panel">
+           <div class="panel-header">
+  <span class="panel-label">Input</span>
+  <div style="display:flex; gap:.5rem; align-items:center;">
+    <span class="line-counter" id="lineCounter">20 lines</span>
+    <button id="sampleBtn" class="line-counter" style="cursor:pointer; padding:.25rem .5rem; border:1px solid var(--border-primary); border-radius:6px; background:var(--bg-secondary); color:var(--text-primary);">
+      Sample
+    </button>
+  </div>
+</div>
+
+            <div class="code-area">
+                <div class="line-numbers" id="lineNumbers">
+                    <div class="line-number">1</div>
+                    <div class="line-number">2</div>
+                    <div class="line-number">3</div>
+                    <div class="line-number">4</div>
+                    <div class="line-number">5</div>
+                    <div class="line-number">6</div>
+                    <div class="line-number">7</div>
+                    <div class="line-number">8</div>
+                    <div class="line-number">9</div>
+                    <div class="line-number">10</div>
+                    <div class="line-number">11</div>
+                    <div class="line-number">12</div>
+                    <div class="line-number">13</div>
+                    <div class="line-number">14</div>
+                    <div class="line-number">15</div>
+                    <div class="line-number">16</div>
+                    <div class="line-number">17</div>
+                    <div class="line-number">18</div>
+                    <div class="line-number">19</div>
+                    <div class="line-number">20</div>
+                </div>
+                <textarea 
+                    id="jsonInput" 
+                    class="code-input" 
+                    placeholder="Paste your JSON here..."
+                    spellcheck="false"
+                ></textarea>
+            </div>
+        </section>
+        
+        <section class="results-panel">
+            <div class="panel-header">
+                <span class="panel-label">Results</span>
+            </div>
+            <div class="results-content">
+                <div class="status-section">
+                    <span class="status-pill empty">EMPTY</span>
+                </div>
+                
+                <div class="error-box hidden">
+                    <div class="error-content">
+                        <strong>JSON Error:</strong>
+                        <p class="error-message">Sample error message</p>
+                    </div>
+                </div>
+                
+                <div class="summary-stats">
+                    <div class="stat-item">
+                        <span class="stat-value">0</span>
+                        <span class="stat-label">Keys</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">0</span>
+                        <span class="stat-label">Depth</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">0</span>
+                        <span class="stat-label">Arrays</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value">0</span>
+                        <span class="stat-label">Objects</span>
+                    </div>
+                </div>
+                
+                <div class="warnings-section">
+                    <div class="warnings-header">
+                        <span class="warnings-label">Warnings</span>
+                        <span class="warnings-count">(0)</span>
+                    </div>
+                    <div class="warnings-list">
+                        <p class="empty-state">No warnings to display</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
